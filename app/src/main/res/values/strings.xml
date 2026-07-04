@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">My Application</string>
+
+    <!-- Pokemon -->
+    <string name="pokemon_search_hint">Pokemon name</string>
+    <string name="pokemon_search_button">Search</string>
+    <string name="pokemon_recent_searches">Recent searches</string>
+    <string name="pokemon_remove_history">Remove %s</string>
+    <string name="pokemon_searching">Searching…</string>
+    <string name="pokemon_id_format">#%d</string>
+    <string name="pokemon_stats">Height: %d  |  Weight: %d</string>
+    <string name="pokemon_base_exp">Base EXP: %d</string>
+    <string name="pokemon_browse_button">Browse</string>
+    <string name="pokemon_list_title">Pokémon</string>
+
+    <!-- Actions -->
+    <string name="action_back">Back</string>
+    <string name="action_retry">Retry</string>
+
+    <!-- Errors -->
+    <string name="error_network">No internet connection</string>
+    <string name="error_not_found">Not found</string>
+    <string name="error_unauthorized">Unauthorized access</string>
+    <string name="error_server">Server error, please try again</string>
+    <string name="error_http">HTTP error %d</string>
+    <string name="error_unexpected">Something went wrong</string>
+</resources>
